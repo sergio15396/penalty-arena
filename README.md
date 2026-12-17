@@ -2,7 +2,7 @@
 
 Juego de penaltis multijugador en tiempo real. Dos jugadores se enfrentan: cada uno elige cómo chutar y cómo parar, y el servidor resuelve la ronda.
 
-**Demo:** próximamente en Render
+**Demo:** https://penalty-arena.onrender.com
 
 > La demo corre en el plan gratuito de Render: si lleva un rato sin visitas, la primera carga puede tardar unos 30-50 segundos mientras el servidor arranca. Para probarla solo, abre la demo en dos pestañas.
 
@@ -50,6 +50,6 @@ El repo incluye `render.yaml`: en Render, **New → Blueprint** y selecciona est
 └── render.yaml      # Configuración de despliegue
 ```
 
-## Autor
+## Autores
 
-Sergio Reyes · [Portfolio](https://sergio15396.github.io/portfolio/) · [GitHub](https://github.com/sergio15396)
+Juan Martín y Sergio Reyes · [Portfolio de Sergio](https://sergio15396.github.io/portfolio/) · [GitHub](https://github.com/sergio15396)
